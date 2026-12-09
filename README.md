@@ -66,6 +66,10 @@ go run main.go
 
 See example config file in `./config/` folder.
 
+Any setting can also be provided (or overridden) as an environment variable: upper-case
+the key and replace `.` with `_`, e.g. `atlas_db.password` -> `ATLAS_DB_PASSWORD`.
+The config file is optional when everything is set via env vars.
+
 ### DB schemas
 
 The data which our code queries is currently assuming 2 separate databases.
